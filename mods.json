@@ -639,6 +639,11 @@
       "name": "Traffic F&F Truck",
       "type": "car",
       "url": "https://github.com/zloy77/azemp-mods/releases/download/v2/traffic_f_f_truck.zip"
+    },
+    {
+      "name": "Elantra Sport",
+      "type": "car",
+      "url": "https://github.com/zloy77/azemp-mods/releases/download/v2/azemp_elantra_sport.zip"
     }
   ]
 }
