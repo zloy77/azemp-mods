@@ -31,6 +31,11 @@
       "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1.0/PlateText.zip"
     },
     {
+      "name": "AzeMP Weather App",
+      "type": "app",
+      "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/DreamRealismWeatherControl.zip"
+    },
+    {
       "name": "AZ Samand",
       "type": "car",
       "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/azemp_ngc_azsamand.zip"
@@ -459,6 +464,26 @@
       "name": "Lada Niva Urban",
       "type": "car",
       "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/azemp_ngc_niva_urban.zip"
+    },
+    {
+      "name": "AC Georgia V6.25",
+      "type": "track",
+      "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/AC_GEORGIA_V6.25.zip"
+    },
+    {
+      "name": "Alman Avtobani",
+      "type": "track",
+      "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/Alman.Avtobani.zip"
+    },
+    {
+      "name": "Hamburg by 4r",
+      "type": "track",
+      "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/Hamburg_by_4r.zip"
+    },
+    {
+      "name": "Shuto Revival Project Beta",
+      "type": "track",
+      "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/shuto_revival_project_beta.zip"
     }
   ]
 }
