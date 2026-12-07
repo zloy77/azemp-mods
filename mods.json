@@ -1,6 +1,21 @@
 {
   "mods": [
     {
+      "name": "Mercedes-Benz S63",
+      "type": "car",
+      "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/azemp_mercedes_benz_s63.zip"
+    },
+    {
+      "name": "Changan CS55 Plus",
+      "type": "car",
+      "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/azemp_changan_cs55.zip"
+    },
+    {
+      "name": "Mercedes-Benz E320",
+      "type": "car",
+      "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1/azemp_ngc_e320_zl77.zip"
+    },
+    {
       "name": "Toyota Aqua",
       "type": "car",
       "url": "https://github.com/azempadmin/azemp-mods/releases/download/v1.0/azemp_ngc_aqua_13.zip"
